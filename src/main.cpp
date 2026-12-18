@@ -13,7 +13,7 @@
 // 1. DISPLAY PIN DEFINITIONS (SPI0: SCK=GP2, MOSI=GP3)
 #define DISP_CS     5
 #define DISP_DC     6
-#define DISP_TE     7
+#define DISP_TE     7    // Not yet used for U8G2
 #define DISP_RESET 10
 
 // 2. TOUCH PIN DEFINITIONS (I2C0)
