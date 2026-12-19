@@ -1,5 +1,12 @@
 # U8g2_test
 
+Touch Test
+
+<img width="637" height="1180" alt="20261219_205830" src="https://github.com/user-attachments/assets/aa761ea5-3532-4a6f-a40e-a49e597d784f" />
+
+<img width="648" height="1198" alt="20261219_205826" src="https://github.com/user-attachments/assets/a6ef7a5c-19b0-44d8-9cfd-fea25d30e9fa" />
+
+
 RP2040
 
 Connection
