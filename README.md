@@ -11,6 +11,26 @@ RP2040
 
 Connection
 
+```
+21 fpc to DIP 2.54
+Adapter
+
+GND		Black			GND
+TP_INT		Purple			GPIO12			1
+TP_SCL		Orange			GPIO9			2
+TP_SDA		Yellow			GPIO8			3
+TP_RST		White			GPIO11			4
+GND		Black			GND
+
+RS		Gray			GPIO6			5	used as DC
+3V3		Red			3V3
+TE		Brown			GPIO7				Not needed
+DC			Not used ?
+CS		Orange			GPIO5			6
+SCK		Yellow			GPIO2			7
+SDI		Blue			GPIO3			8
+RESET		White			GPIO10			9
+```
 
 
 ```
